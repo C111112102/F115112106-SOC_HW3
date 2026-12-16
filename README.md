@@ -14,3 +14,6 @@
  └── image.ub   ──> U-Boot 載入 Linux Kernel + Device Tree + RootFS 進入系統
 ```
 
+2. 開發環境與硬體準備 (Environment Setup)
+2.1 硬體描述檔來源
+沿用作業二（HW2）在 Vivado 2018.3 完成並匯出的硬體描述檔 design_HW2_wrapper.hdf（位於 Windows 目錄 C:\SOC\1029\HW3\），作為 PetaLinux 產生 PS 端初始化設定與設備樹的基礎。
