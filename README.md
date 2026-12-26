@@ -32,6 +32,7 @@
    ```
 2. **重新開機並完成帳號初始化**：
    重新啟動電腦後開啟 Ubuntu 終端機視窗，設定使用者名稱（`smallrun`）與密碼，確認出現 `smallrun@SmallRun:~$` 提示字元，且 Windows 檔案總管左側出現 `Linux > Ubuntu` 根目錄結構（`/home/smallrun`、`/opt` 等）。
+   
    ![Block](https://github.com/C111112102/F115112106-SOC_HW3/blob/main/image/%E8%9E%A2%E5%B9%95%E6%93%B7%E5%8F%96%E7%95%AB%E9%9D%A2%202026-12-26%20232213.png)
 
 ### 2.2 建立 Docker 容器 (`plnx_dev`) 並安裝 PetaLinux 2018.3
