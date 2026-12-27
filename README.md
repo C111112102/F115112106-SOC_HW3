@@ -140,6 +140,10 @@ mount /dev/mmcblk0p1 /mnt
 ls -lh /mnt
 ```
 
+[HW3_1](https://youtu.be/XdJy6yM1AJQ)
+[HW3_2](https://youtu.be/or3gIKTa6Q4)
+[HW3_1](https://youtu.be/6bQIEb4pgnI)
+
 ### 5.3 步驟三：驗收結果確認
 
 * **開發板指示燈狀態**：右上角 `POWER` 綠燈恆亮；由於本階段僅執行純 Linux 開機（未燒錄 PL 端硬體位元流），`DONE` 指示燈與 8 顆 LED 均保持熄滅。
