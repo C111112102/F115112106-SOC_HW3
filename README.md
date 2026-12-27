@@ -106,7 +106,8 @@ Zynq-7020 的 BootROM 可直接讀取 FAT32 檔案系統中的 `BOOT.BIN`，無�
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | **調整前 (JTAG 模式)** | ON (上) | ON (上) | ON (上) | ON (上) | ON (上) | ON (上) |
 | **調整後 (SD 卡開機模式)** | **ON (上)** | **ON (上)** | **OFF (下)** | **OFF (下)** | **ON (上)** | **ON (上)** |
-![Block](https://github.com/C111112102/F115112106-SOC_HW3/blob/main/image/IMG_6069.HEIC)
+
+![Block](https://github.com/C111112102/F115112106-SOC_HW3/blob/main/image/IMG_6069.png)
 
 ### 4.3 步驟三：連接 `PS-UART` 序列埠與設定 PuTTY
 
