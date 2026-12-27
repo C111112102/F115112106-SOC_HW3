@@ -140,14 +140,15 @@ mount /dev/mmcblk0p1 /mnt
 ls -lh /mnt
 ```
 
-[HW3_1](https://youtu.be/XdJy6yM1AJQ)
-[HW3_2](https://youtu.be/or3gIKTa6Q4)
-[HW3_1](https://youtu.be/6bQIEb4pgnI)
-
 ### 5.3 步驟三：驗收結果確認
 
 * **開發板指示燈狀態**：右上角 `POWER` 綠燈恆亮；由於本階段僅執行純 Linux 開機（未燒錄 PL 端硬體位元流），`DONE` 指示燈與 8 顆 LED 均保持熄滅。
 * **終端機輸出結果**：`uname -a` 顯示 `Linux hw3_plnx 4.14.0-xilinx-v2018.3 armv7l GNU/Linux`，`ls -lh /mnt` 正確列出 `BOOT.BIN` 與 `image.ub`，確認嵌入式 Linux 作業系統已成功於 Zynq-7020 開發板獨立開機運行。
+
+## 影片連結
+[HW3_1](https://youtu.be/XdJy6yM1AJQ)
+[HW3_2](https://youtu.be/or3gIKTa6Q4)
+[HW3_3](https://youtu.be/6bQIEb4pgnI)
 
 ## 6. 實驗問題與排除紀錄 (Troubleshooting)
 
